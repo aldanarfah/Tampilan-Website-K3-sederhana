@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <title>Fasilitas & Standar K3 - Safety Facilities</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Fasilitas K3, Klinik Perusahaan, Hydrant, Ambulans, ISO 45001" name="keywords">
+    <meta content="Informasi mengenai fasilitas dan standar keselamatan yang dimiliki perusahaan." name="description">
+
+    <link href="img/favicon.ico" rel="icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Open+Sans&display=swap"
+        rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #28a745 !important;
+            --secondary: #ffc107 !important;
+            --dark: #343a40 !important;
+        }
+        .text-primary { color: var(--primary) !important; }
+        .bg-primary { background-color: var(--primary) !important; }
+        .btn-primary { background-color: var(--primary) !important; border-color: var(--primary) !important; }
+        .text-secondary { color: var(--secondary) !important; }
+        .bg-secondary { background-color: var(--secondary) !important; }
+        .btn-secondary { background-color: var(--secondary) !important; border-color: var(--secondary) !important; color: #000 !important; }
+        .top-bar .text-primary { color: #ffc107 !important; } 
+    </style>
+</head>
+
+<body>
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+    <div class="container-fluid bg-dark top-bar wow fadeIn" data-wow-delay="0.1s">
+        <div class="row align-items-center h-100">
+            <div class="col-lg-4 text-center text-lg-start">
+                <a href="index.html">
+                    <h1 class="display-5 text-white m-0">Safety<span class="text-primary">First</span></h1>
+                </a>
+            </div>
+            <div class="col-lg-8 d-none d-lg-block">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="d-flex justify-content-end">
+                            <div class="flex-shrink-0 btn-square bg-primary">
+                                <i class="fa fa-phone-alt text-white"></i>
+                            </div>
+                            <div class="ms-2">
+                                <h6 class="text-light mb-0">Emergency Call</h6>
+                                <span class="text-white">+62 123 456 789</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="d-flex justify-content-end">
+                            <div class="flex-shrink-0 btn-square bg-primary">
+                                <i class="fa fa-envelope-open text-white"></i>
+                            </div>
+                            <div class="ms-2">
+                                <h6 class="text-light mb-0">Email HSE</h6>
+                                <span class="text-white">hse@perusahaan.com</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="d-flex justify-content-end">
+                            <div class="flex-shrink-0 btn-square bg-primary">
+                                <i class="fa fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div class="ms-2">
+                                <h6 class="text-light mb-0">Lokasi Posko</h6>
+                                <span class="text-white">Gedung A, Lt. 1</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-dark px-0 wow fadeIn" data-wow-delay="0.1s">
+        <div class="nav-bar">
+            <nav class="navbar navbar-expand-lg bg-primary navbar-dark px-4 py-lg-0">
+                <h4 class="d-lg-none m-0 text-white">Menu K3</h4>
+                <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse"
+                    data-bs-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto">
+                        <a href="index.html" class="nav-item nav-link">Beranda</a>
+                        <a href="about.html" class="nav-item nav-link">Tentang P2K3</a>
+                        <a href="service.html" class="nav-item nav-link">Program K3</a>
+                        <a href="pelatihan.html" class="nav-item nav-link">Pelatihan</a>
+                        <div class="nav-item dropdown">
+                            <a href="#!" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Informasi</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="fasilitas.html" class="dropdown-item active">Fasilitas K3</a> <a href="team.html" class="dropdown-item">Tim Safety</a>
+                                <a href="testimonial.html" class="dropdown-item">Kebijakan K3</a>
+                            </div>
+                        </div>
+                        <a href="contact.html" class="nav-item nav-link">Kontak Darurat</a>
+                    </div>
+                    <a href="report.html" class="btn btn-danger py-4 px-lg-5 d-none d-lg-block">LAPOR BAHAYA <i class="fa fa-exclamation-triangle ms-3"></i></a>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <div class="container-fluid page-header py-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container text-center py-4">
+            <h1 class="display-3 animated slideInDown">Fasilitas & Standar K3</h1>
+            <nav aria-label="breadcrumb animated slideInDown">
+                <ol class="breadcrumb justify-content-center mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Beranda</a></li>
+                    <li class="breadcrumb-item"><a href="#!">Informasi</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Fasilitas K3</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <div class="container-fluid bg-primary mb-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container">
+            <div class="row g-0">
+                <div class="col-lg-11">
+                    <div class="h-100 py-5 d-flex align-items-center">
+                        <button type="button" class="btn-play" data-bs-toggle="modal"
+                            data-src="https://www.youtube.com/embed/DWRcNpR6Kdc" data-bs-target="#videoModal">
+                            <span></span>
+                        </button>
+                        <h3 class="ms-5 mb-0 text-white">Kami berinvestasi pada teknologi keselamatan terbaik untuk melindungi aset berharga kami: Anda.
+                        </h3>
+                    </div>
+                </div>
+                <div class="d-none d-lg-block col-lg-1">
+                    <div class="h-100 w-100 bg-secondary d-flex align-items-center justify-content-center">
+                        <span class="text-dark fw-bold" style="transform: rotate(-90deg);">Scroll Bawah</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content rounded-0">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Video Fasilitas K3</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe class="embed-responsive-item" src="" id="video" allowfullscreen
+                            allowscriptaccess="always" allow="autoplay"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <div class="rounded overflow-hidden">
+                        <div class="row g-0">
+                            <div class="col-sm-6 wow fadeIn" data-wow-delay="0.1s">
+                                <div class="text-center bg-primary py-5 px-4 h-100">
+                                    <i class="fa fa-clock fa-3x text-white mb-3"></i>
+                                    <h1 class="display-5 text-white mb-0" data-toggle="counter-up">5000</h1>
+                                    <span class="text-white">Jam Kerja Aman</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-6 wow fadeIn" data-wow-delay="0.3s">
+                                <div class="text-center bg-secondary py-5 px-4 h-100">
+                                    <i class="fa fa-certificate fa-3x text-dark mb-3"></i>
+                                    <h1 class="display-5 text-dark mb-0" data-toggle="counter-up">12</h1>
+                                    <span class="text-dark">Sertifikasi ISO</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-6 wow fadeIn" data-wow-delay="0.5s">
+                                <div class="text-center bg-secondary py-5 px-4 h-100">
+                                    <i class="fa fa-clipboard-check fa-3x text-dark mb-3"></i>
+                                    <h1 class="display-5 text-dark mb-0" data-toggle="counter-up">150</h1>
+                                    <span class="text-dark">Audit Internal/Tahun</span>
+                                </div>
+                            </div>
+                            <div class="col-sm-6 wow fadeIn" data-wow-delay="0.7s">
+                                <div class="text-center bg-primary py-5 px-4 h-100">
+                                    <i class="fa fa-user-shield fa-3x text-white mb-3"></i>
+                                    <h1 class="display-5 text-white mb-0" data-toggle="counter-up">800</h1>
+                                    <span class="text-white">Pekerja Tersertifikasi</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <p class="section-title bg-white text-start text-primary pe-3">Infrastruktur Kami</p>
+                    <h1 class="display-6 mb-4 wow fadeIn" data-wow-delay="0.2s">Fasilitas Penunjang Keselamatan</h1>
+                    <p class="mb-4 wow fadeIn" data-wow-delay="0.3s">Kami menyediakan sarana dan prasarana lengkap untuk menjamin respons cepat dalam keadaan darurat dan pemantauan kesehatan pekerja.</p>
+                    
+                    <div class="row g-4">
+                        <div class="col-12 wow fadeIn" data-wow-delay="0.4s">
+                            <div class="d-flex align-items-center">
+                                <div class="btn-square bg-light rounded-circle me-3">
+                                    <i class="fa fa-hospital text-primary"></i>
+                                </div>
+                                <span><b>Klinik Perusahaan 24 Jam:</b> Dilengkapi dokter jaga, paramedis, dan obat-obatan lengkap.</span>
+                            </div>
+                        </div>
+                        <div class="col-12 wow fadeIn" data-wow-delay="0.5s">
+                            <div class="d-flex align-items-center">
+                                <div class="btn-square bg-light rounded-circle me-3">
+                                    <i class="fa fa-ambulance text-primary"></i>
+                                </div>
+                                <span><b>Mobil Ambulans:</b> Siap siaga untuk evakuasi medis darurat ke RS rujukan.</span>
+                            </div>
+                        </div>
+                        <div class="col-12 wow fadeIn" data-wow-delay="0.6s">
+                            <div class="d-flex align-items-center">
+                                <div class="btn-square bg-light rounded-circle me-3">
+                                    <i class="fa fa-fire-extinguisher text-primary"></i>
+                                </div>
+                                <span><b>Sistem Proteksi Kebakaran:</b> Hydrant di setiap blok, APAR setiap 15 meter, dan Smoke Detector.</span>
+                            </div>
+                        </div>
+                         <div class="col-12 wow fadeIn" data-wow-delay="0.7s">
+                            <div class="d-flex align-items-center">
+                                <div class="btn-square bg-light rounded-circle me-3">
+                                    <i class="fa fa-map-signs text-primary"></i>
+                                </div>
+                                <span><b>Assembly Point:</b> Titik kumpul aman yang luas dan bebas hambatan di 4 lokasi strategis.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex mt-4 wow fadeIn" data-wow-delay="0.8s">
+                        <a class="btn btn-primary py-3 px-4 me-3" href="report.html">Lapor Kerusakan Alat</a>
+                        <a class="btn btn-secondary py-3 px-4" href="contact.html">Lokasi Peta</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid banner py-5">
+        <div class="container">
+            <div class="banner-inner bg-light p-5 wow fadeIn" data-wow-delay="0.1s">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 py-5 text-center">
+                        <h1 class="display-6 wow fadeIn" data-wow-delay="0.3s">Sertifikasi & Standar Mutu</h1>
+                        <p class="fs-5 mb-4 wow fadeIn" data-wow-delay="0.5s">Kami bangga telah menerapkan standar internasional dalam sistem manajemen kami.</p>
+                        
+                        <div class="row justify-content-center g-4">
+                            <div class="col-4 col-md-2">
+                                <i class="fa fa-check-double fa-3x text-primary mb-2"></i>
+                                <h6 class="text-dark">ISO 45001</h6>
+                            </div>
+                             <div class="col-4 col-md-2">
+                                <i class="fa fa-check-double fa-3x text-primary mb-2"></i>
+                                <h6 class="text-dark">ISO 9001</h6>
+                            </div>
+                             <div class="col-4 col-md-2">
+                                <i class="fa fa-check-double fa-3x text-primary mb-2"></i>
+                                <h6 class="text-dark">SMK3 Emas</h6>
+                            </div>
+                             <div class="col-4 col-md-2">
+                                <i class="fa fa-check-double fa-3x text-primary mb-2"></i>
+                                <h6 class="text-dark">ISO 14001</h6>
+                            </div>
+                        </div>
+
+                        <div class="d-flex justify-content-center mt-5 wow fadeIn" data-wow-delay="0.7s">
+                            <a class="btn btn-primary py-3 px-4" href="#!">Lihat Sertifikat</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid footer py-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container">
+            <div class="row g-5 py-5">
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Kantor HSE</h4>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Kawasan Industri Blok A, Jakarta</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+62 21 345 6789</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>hse@perusahaan.com</p>
+                    <div class="d-flex pt-3">
+                        <a class="btn btn-square btn-primary me-2" href="#!"><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-square btn-primary me-2" href="#!"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Tautan Cepat</h4>
+                    <a class="btn btn-link" href="#!">Tentang P2K3</a>
+                    <a class="btn btn-link" href="#!">Kontak Darurat</a>
+                    <a class="btn btn-link" href="#!">Program K3</a>
+                    <a class="btn btn-link" href="#!">Kebijakan Perusahaan</a>
+                    <a class="btn btn-link" href="#!">Lapor Bahaya</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Jam Operasional Klinik</h4>
+                    <p class="mb-1">Senin - Jumat</p>
+                    <h6 class="text-light">08:00 - 17:00 WIB</h6>
+                    <p class="mb-1">Sabtu</p>
+                    <h6 class="text-light">08:00 - 12:00 WIB</h6>
+                    <p class="mb-1">IGD / Darurat</p>
+                    <h6 class="text-light">24 Jam (On Call)</h6>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Galeri Kegiatan</h4>
+                    <div class="row g-2">
+                        <div class="col-4">
+                            <img class="img-fluid w-100" src="img/gallery-1.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid w-100" src="img/gallery-2.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid w-100" src="img/gallery-3.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid w-100" src="img/gallery-4.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid w-100" src="img/gallery-5.jpg" alt="">
+                        </div>
+                        <div class="col-4">
+                            <img class="img-fluid w-100" src="img/gallery-6.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright pt-5">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a class="fw-semi-bold" href="#!">Divisi HSE & IT</a>, All Right Reserved.
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                       Designed By <a class="fw-semi-bold" href="https://htmlcodex.com">HTML Codex</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <a href="#!" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
